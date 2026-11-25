@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-20T08:54:16",
+ "generatedAt": "2026-11-25T05:51:33",
  "detours": [
   {
    "id": "wfs-2193",
@@ -91,6 +91,53 @@
    "reason": "Vialidad calle Pittamiglio, L36 continua por Tte Rinaldi",
    "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
    "confidence": "confirmed"
+  },
+  {
+   "id": "im-99280",
+   "lines": [
+    "104",
+    "180",
+    "187",
+    "188",
+    "21",
+    "60",
+    "62",
+    "64",
+    "CE1",
+    "D10",
+    "D11",
+    "D9",
+    "149",
+    "522",
+    "427",
+    "538",
+    "582"
+   ],
+   "validity": {
+    "start": "2026-11-24T00:00:00",
+    "end": "2026-12-01T00:00:00"
+   },
+   "suspendedStops": [
+    4373,
+    4576,
+    4600,
+    4624
+   ],
+   "provisionalStops": [
+    {
+     "name": "Mercedes y Ejido",
+     "lat": -34.903757,
+     "lon": -56.187285
+    },
+    {
+     "name": "Colonia y Germán Barbato",
+     "lat": -34.904499,
+     "lon": -56.185944
+    }
+   ],
+   "reason": "Desvíos de ómnibus por la marcha del 25N",
+   "source": "https://montevideo.gub.uy/noticias/desvios-de-omnibus-por-la-marcha-del-25n-0",
+   "confidence": "unconfirmed"
   }
  ]
 }
