@@ -1,20 +1,7 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-25T05:51:33",
+ "generatedAt": "2026-11-26T00:38:44",
  "detours": [
-  {
-   "id": "wfs-2193",
-   "validity": {
-    "start": "2025-07-22T09:00:00",
-    "end": "2027-07-22T03:00:00"
-   },
-   "suspendedStops": [
-    2193
-   ],
-   "reason": "Parada suprimida por trabajos en centro comercial Tres Cruces. Parada en Av. Italia esq. Bv. Artigas.",
-   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
-   "confidence": "confirmed"
-  },
   {
    "id": "wfs-3357",
    "validity": {
