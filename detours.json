@@ -1,7 +1,59 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-26T00:38:44",
+ "generatedAt": "2026-12-01T02:55:56",
  "detours": [
+  {
+   "id": "wfs-2116",
+   "validity": {
+    "start": "2026-11-30T08:00:00",
+    "end": "2027-01-07T00:00:00"
+   },
+   "suspendedStops": [
+    2116
+   ],
+   "reason": "líneas por calle 21 de Setiembre, Bv. Artigas",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-2117",
+   "validity": {
+    "start": "2026-11-30T08:00:00",
+    "end": "2027-01-07T00:00:00"
+   },
+   "suspendedStops": [
+    2117
+   ],
+   "reason": "líneas por calle 21 de Setiembre, Bv. Artigas",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-2118",
+   "validity": {
+    "start": "2026-11-30T08:00:00",
+    "end": "2027-01-07T00:00:00"
+   },
+   "suspendedStops": [
+    2118
+   ],
+   "reason": "líneas por calle 21 de Setiembre, Bv. Artigas",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-2119",
+   "validity": {
+    "start": "2026-11-30T08:00:00",
+    "end": "2027-01-07T00:00:00"
+   },
+   "suspendedStops": [
+    2119
+   ],
+   "reason": "líneas por calle 21 de Setiembre, Bv. Artigas",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
   {
    "id": "wfs-3357",
    "validity": {
@@ -24,6 +76,19 @@
     4003
    ],
    "reason": "Parada suspendida. Próxima parada en Rodó esq. Acevedo Díaz.",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-4457",
+   "validity": {
+    "start": "2026-11-30T08:00:00",
+    "end": "2027-01-07T00:00:00"
+   },
+   "suspendedStops": [
+    4457
+   ],
+   "reason": "líneas por calle 21 de Setiembre, Bv. Artigas",
    "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
    "confidence": "confirmed"
   },
@@ -78,53 +143,6 @@
    "reason": "Vialidad calle Pittamiglio, L36 continua por Tte Rinaldi",
    "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
    "confidence": "confirmed"
-  },
-  {
-   "id": "im-99280",
-   "lines": [
-    "104",
-    "180",
-    "187",
-    "188",
-    "21",
-    "60",
-    "62",
-    "64",
-    "CE1",
-    "D10",
-    "D11",
-    "D9",
-    "149",
-    "522",
-    "427",
-    "538",
-    "582"
-   ],
-   "validity": {
-    "start": "2026-11-24T00:00:00",
-    "end": "2026-12-01T00:00:00"
-   },
-   "suspendedStops": [
-    4373,
-    4576,
-    4600,
-    4624
-   ],
-   "provisionalStops": [
-    {
-     "name": "Mercedes y Ejido",
-     "lat": -34.903757,
-     "lon": -56.187285
-    },
-    {
-     "name": "Colonia y Germán Barbato",
-     "lat": -34.904499,
-     "lon": -56.185944
-    }
-   ],
-   "reason": "Desvíos de ómnibus por la marcha del 25N",
-   "source": "https://montevideo.gub.uy/noticias/desvios-de-omnibus-por-la-marcha-del-25n-0",
-   "confidence": "unconfirmed"
   }
  ]
 }
