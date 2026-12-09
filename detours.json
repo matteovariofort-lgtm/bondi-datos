@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T02:55:56",
+ "generatedAt": "2026-12-09T08:41:09",
  "detours": [
   {
    "id": "wfs-2116",
@@ -143,6 +143,30 @@
    "reason": "Vialidad calle Pittamiglio, L36 continua por Tte Rinaldi",
    "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
    "confidence": "confirmed"
+  },
+  {
+   "id": "im-99288",
+   "lines": [
+    "145",
+    "149",
+    "407",
+    "117",
+    "199",
+    "192",
+    "300",
+    "405"
+   ],
+   "validity": {
+    "start": "2026-11-30T00:00:00",
+    "end": "2027-01-07T00:00:00"
+   },
+   "suspendedStops": [
+    2115,
+    4457
+   ],
+   "reason": "Intendencia amplía propuesta en parque Rodó durante las ferias de fin de año",
+   "source": "https://montevideo.gub.uy/noticias/intendencia-amplia-propuesta-en-parque-rodo-durante-las-ferias-de-fin-de-ano",
+   "confidence": "unconfirmed"
   }
  ]
 }
