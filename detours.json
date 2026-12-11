@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T08:41:09",
+ "generatedAt": "2026-12-11T07:56:58",
  "detours": [
   {
    "id": "wfs-2116",
@@ -166,6 +166,25 @@
    ],
    "reason": "Intendencia amplía propuesta en parque Rodó durante las ferias de fin de año",
    "source": "https://montevideo.gub.uy/noticias/intendencia-amplia-propuesta-en-parque-rodo-durante-las-ferias-de-fin-de-ano",
+   "confidence": "unconfirmed"
+  },
+  {
+   "id": "im-99376",
+   "lines": [
+    "427",
+    "582",
+    "524",
+    "538"
+   ],
+   "validity": {
+    "start": "2026-12-13T19:00:00",
+    "end": "2026-12-20T19:00:00"
+   },
+   "suspendedStops": [
+    4576
+   ],
+   "reason": "Desfile de Carnaval de las Promesas",
+   "source": "https://montevideo.gub.uy/noticias/desfile-de-carnaval-de-las-promesas-0",
    "confidence": "unconfirmed"
   }
  ]
