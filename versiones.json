@@ -1,13 +1,13 @@
 {
  "ultima": {
-  "versionCode": 1000001,
-  "versionName": "1.0.0a",
+  "versionCode": 1000002,
+  "versionName": "1.0.0b",
   "novedades": {
-   "es": "Mapa más claro: las paradas se ven una por una y, al alejar, los nombres de los barrios; tu ubicación resalta en azul. En cada parada aparece primero lo que llega en la próxima hora. Además, arreglos en los arribos, en «Avisame» y en la actualización de la app.",
-   "en": "A clearer map: stops show one by one and, zoomed out, neighbourhood names; your location stands out in blue. Each stop now shows what arrives in the next hour first. Plus fixes to arrivals, “Notify me” and in-app updates."
+   "es": "Vuelven los ómnibus en vivo: la Intendencia cambió cómo numera los coches y Bondi dejó de mostrarlos en el mapa y en las paradas.",
+   "en": "Live buses are back: the Intendencia changed how it numbers buses and Bondi had stopped showing them on the map and at stops."
   },
-  "url": "https://github.com/matteovariofort-lgtm/bondi-datos/releases/download/v1.0.0a/bondi-v1.0.0a.apk",
-  "sha256": "809e95d40eb95e5d70231dccc53d5fae2b658084cec242320b8e6ed2fc954d97",
-  "fecha": "2026-11-13"
+  "url": "https://github.com/matteovariofort-lgtm/bondi-datos/releases/download/v1.0.0b/bondi-v1.0.0b.apk",
+  "sha256": "78df82a698a91dd4c1f7900044f28618d187fa8dce649b2744ce4d09125b6d0c",
+  "fecha": "2026-12-15"
  }
 }
