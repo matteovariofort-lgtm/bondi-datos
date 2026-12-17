@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T07:56:58",
+ "generatedAt": "2026-12-17T07:07:57",
  "detours": [
   {
    "id": "wfs-2116",
@@ -69,8 +69,8 @@
   {
    "id": "wfs-4003",
    "validity": {
-    "start": "2024-12-06T11:00:00",
-    "end": "2026-12-30T11:00:00"
+    "start": "2024-12-06T14:00:00",
+    "end": "2026-12-30T14:00:00"
    },
    "suspendedStops": [
     4003
@@ -89,6 +89,71 @@
     4457
    ],
    "reason": "líneas por calle 21 de Setiembre, Bv. Artigas",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-4769",
+   "validity": {
+    "start": "2026-12-15T06:00:00",
+    "end": "2026-12-18T00:00:00"
+   },
+   "suspendedStops": [
+    4769
+   ],
+   "reason": "Parada suspendida. líneas por calle Reconquista",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-4770",
+   "validity": {
+    "start": "2026-12-15T06:00:00",
+    "end": "2026-12-18T00:00:00"
+   },
+   "suspendedStops": [
+    4770
+   ],
+   "reason": "Parada suspendida. líneas por calle Reconquista",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-4771",
+   "validity": {
+    "start": "2026-12-15T06:00:00",
+    "end": "2026-12-18T00:00:00"
+   },
+   "suspendedStops": [
+    4771
+   ],
+   "reason": "Parada suspendida. líneas por calle Reconquista",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-4772",
+   "validity": {
+    "start": "2026-12-15T06:00:00",
+    "end": "2026-12-18T00:00:00"
+   },
+   "suspendedStops": [
+    4772
+   ],
+   "reason": "Parada suspendida. líneas por calle Reconquista",
+   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "wfs-5108",
+   "validity": {
+    "start": "2026-12-15T06:00:00",
+    "end": "2026-12-18T00:00:00"
+   },
+   "suspendedStops": [
+    5108
+   ],
+   "reason": "Parada suspendida. líneas por calle Reconquista",
    "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
    "confidence": "confirmed"
   },
@@ -164,27 +229,8 @@
     2115,
     4457
    ],
-   "reason": "Intendencia amplía propuesta en parque Rodó durante las ferias de fin de año",
-   "source": "https://montevideo.gub.uy/noticias/intendencia-amplia-propuesta-en-parque-rodo-durante-las-ferias-de-fin-de-ano",
-   "confidence": "unconfirmed"
-  },
-  {
-   "id": "im-99376",
-   "lines": [
-    "427",
-    "582",
-    "524",
-    "538"
-   ],
-   "validity": {
-    "start": "2026-12-13T19:00:00",
-    "end": "2026-12-20T19:00:00"
-   },
-   "suspendedStops": [
-    4576
-   ],
-   "reason": "Desfile de Carnaval de las Promesas",
-   "source": "https://montevideo.gub.uy/noticias/desfile-de-carnaval-de-las-promesas-0",
+   "reason": "Intendencia suma servicios en Parque Rodó durante las ferias de fin de año",
+   "source": "https://montevideo.gub.uy/noticias/intendencia-suma-servicios-en-parque-rodo-durante-las-ferias-de-fin-de-ano",
    "confidence": "unconfirmed"
   }
  ]
