@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T07:07:57",
+ "generatedAt": "2026-12-18T16:50:52",
  "detours": [
   {
    "id": "wfs-2116",
@@ -89,71 +89,6 @@
     4457
    ],
    "reason": "líneas por calle 21 de Setiembre, Bv. Artigas",
-   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
-   "confidence": "confirmed"
-  },
-  {
-   "id": "wfs-4769",
-   "validity": {
-    "start": "2026-12-15T06:00:00",
-    "end": "2026-12-18T00:00:00"
-   },
-   "suspendedStops": [
-    4769
-   ],
-   "reason": "Parada suspendida. líneas por calle Reconquista",
-   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
-   "confidence": "confirmed"
-  },
-  {
-   "id": "wfs-4770",
-   "validity": {
-    "start": "2026-12-15T06:00:00",
-    "end": "2026-12-18T00:00:00"
-   },
-   "suspendedStops": [
-    4770
-   ],
-   "reason": "Parada suspendida. líneas por calle Reconquista",
-   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
-   "confidence": "confirmed"
-  },
-  {
-   "id": "wfs-4771",
-   "validity": {
-    "start": "2026-12-15T06:00:00",
-    "end": "2026-12-18T00:00:00"
-   },
-   "suspendedStops": [
-    4771
-   ],
-   "reason": "Parada suspendida. líneas por calle Reconquista",
-   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
-   "confidence": "confirmed"
-  },
-  {
-   "id": "wfs-4772",
-   "validity": {
-    "start": "2026-12-15T06:00:00",
-    "end": "2026-12-18T00:00:00"
-   },
-   "suspendedStops": [
-    4772
-   ],
-   "reason": "Parada suspendida. líneas por calle Reconquista",
-   "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
-   "confidence": "confirmed"
-  },
-  {
-   "id": "wfs-5108",
-   "validity": {
-    "start": "2026-12-15T06:00:00",
-    "end": "2026-12-18T00:00:00"
-   },
-   "suspendedStops": [
-    5108
-   ],
-   "reason": "Parada suspendida. líneas por calle Reconquista",
    "source": "https://geoserver.montevideo.gub.uy/geoserver/ows?service=wfs&version=2.0.0&request=GetFeature&typename=imm:v_uptu_ubic_paradas_con_horarios_deshabilitadas&outputFormat=application/json",
    "confidence": "confirmed"
   },
